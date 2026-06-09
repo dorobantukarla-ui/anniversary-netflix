@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aniversare 6 Luni ❤️</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <h1 class="logo">💑 OUR STORY</h1>
+            <p class="subtitle">6 Months of Love</p>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="container">
+        <!-- Profiles Section -->
+        <section class="profiles-section">
+            <h2 class="section-title">Alege luna noastră</h2>
+            <div class="profiles-grid">
+                <!-- Month 1 -->
+                <div class="profile-card" data-month="1">
+                    <div class="profile-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        <span class="month-number">01</span>
+                    </div>
+                    <div class="profile-info">
+                        <h3>Luna 1</h3>
+                        <p>Intâlnirea</p>
+                    </div>
+                    <div class="play-button">▶</div>
+                </div>
+
+                <!-- Month 2 -->
+                <div class="profile-card" data-month="2">
+                    <div class="profile-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        <span class="month-number">02</span>
+                    </div>
+                    <div class="profile-info">
+                        <h3>Luna 2</h3>
+                        <p>Cuplul</p>
+                    </div>
+                    <div class="play-button">▶</div>
+                </div>
+
+                <!-- Month 3 -->
+                <div class="profile-card" data-month="3">
+                    <div class="profile-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                        <span class="month-number">03</span>
+                    </div>
+                    <div class="profile-info">
+                        <h3>Luna 3</h3>
+                        <p>Aventura</p>
+                    </div>
+                    <div class="play-button">▶</div>
+                </div>
+
+                <!-- Month 4 -->
+                <div class="profile-card" data-month="4">
+                    <div class="profile-image" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                        <span class="month-number">04</span>
+                    </div>
+                    <div class="profile-info">
+                        <h3>Luna 4</h3>
+                        <p>Iubire</p>
+                    </div>
+                    <div class="play-button">▶</div>
+                </div>
+
+                <!-- Month 5 -->
+                <div class="profile-card" data-month="5">
+                    <div class="profile-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                        <span class="month-number">05</span>
+                    </div>
+                    <div class="profile-info">
+                        <h3>Luna 5</h3>
+                        <p>Momente</p>
+                    </div>
+                    <div class="play-button">▶</div>
+                </div>
+
+                <!-- Month 6 -->
+                <div class="profile-card" data-month="6">
+                    <div class="profile-image" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                        <span class="month-number">06</span>
+                    </div>
+                    <div class="profile-info">
+                        <h3>Luna 6</h3>
+                        <p>Pentru Totdeauna</p>
+                    </div>
+                    <div class="play-button">▶</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Video Modal -->
+        <div id="videoModal" class="modal hidden">
+            <div class="modal-content">
+                <button class="close-btn">&times;</button>
+                <div class="video-container">
+                    <iframe id="videoPlayer" width="100%" height="100%" frameborder="0" allowfullscreen></iframe>
+                </div>
+                <h2 id="videoTitle" class="video-title"></h2>
+            </div>
+        </div>
+
+        <!-- Photos Gallery Section -->
+        <section class="gallery-section">
+            <h2 class="section-title">Momentele noastre</h2>
+            <div class="photos-grid">
+                <div class="photo-card">
+                    <div class="photo-placeholder" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        <span class="photo-number">📷</span>
+                    </div>
+                    <p class="photo-caption">Poza 1</p>
+                </div>
+
+                <div class="photo-card">
+                    <div class="photo-placeholder" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        <span class="photo-number">📷</span>
+                    </div>
+                    <p class="photo-caption">Poza 2</p>
+                </div>
+
+                <div class="photo-card">
+                    <div class="photo-placeholder" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                        <span class="photo-number">📷</span>
+                    </div>
+                    <p class="photo-caption">Poza 3</p>
+                </div>
+
+                <div class="photo-card">
+                    <div class="photo-placeholder" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                        <span class="photo-number">📷</span>
+                    </div>
+                    <p class="photo-caption">Poza 4</p>
+                </div>
+
+                <div class="photo-card">
+                    <div class="photo-placeholder" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                        <span class="photo-number">📷</span>
+                    </div>
+                    <p class="photo-caption">Poza 5</p>
+                </div>
+
+                <div class="photo-card">
+                    <div class="photo-placeholder" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                        <span class="photo-number">📷</span>
+                    </div>
+                    <p class="photo-caption">Poza 6</p>
+                </div>
+
+                <div class="photo-card">
+                    <div class="photo-placeholder" style="background: linear-gradient(135deg, #ff9a56 0%, #ff6a88 100%);">
+                        <span class="photo-number">📷</span>
+                    </div>
+                    <p class="photo-caption">Poza 7</p>
+                </div>
+
+                <div class="photo-card">
+                    <div class="photo-placeholder" style="background: linear-gradient(135deg, #2e2e78 0%, #662d91 100%);">
+                        <span class="photo-number">📷</span>
+                    </div>
+                    <p class="photo-caption">Poza 8</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>Te iubesc ❤️ Fericit aniversar!</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
